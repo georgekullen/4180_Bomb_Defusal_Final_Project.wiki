@@ -84,7 +84,8 @@ Imported Libraries:
 Main.cpp is too large to leave here.  Here are some valuable snippets:
 
 Imports and Initalizations:
-`#include "mbed.h"
+`
+#include "mbed.h"
 #include "LSM9DS1.h"
 #include "uLCD_4DGL.h"
 #include "Speaker.h"
@@ -146,7 +147,8 @@ int targetCircleX = 64;
 int targetCircleY = 64;
 int playerCircleX = rand()%(100) + 10;
 int playerCircleY = rand()%(100) + 10;
-int timeToMove = 0;`
+int timeToMove = 0;
+`
 Pushbutton Interrupts:
 `void pb3_hit_interrupt (void) {
     if(LED_run) {
