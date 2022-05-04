@@ -350,9 +350,7 @@ Game Selection Randomization:
             uLCD.printf("Trivia!\n");`
 
 LED Game:
-
-`
-            int currentStrikes = strikes;
+            `int currentStrikes = strikes;
             int currentDubs = dubs;
             switch(difficulty) {
                 case 1:
