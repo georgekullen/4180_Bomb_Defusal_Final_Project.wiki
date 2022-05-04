@@ -21,7 +21,7 @@
 * [3 Pushbuttons](https://www.sparkfun.com/products/97)
 * [Speaker](https://www.sparkfun.com/products/11089)
 * [Resistors: 330ohm](https://www.sparkfun.com/products/14490)
-* [Jumper Wires(M/M and M/F)](https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794)
+* [Jumper Wires M/M and M/F](https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794)
 * [Rotary Pulse Generator](https://www.sparkfun.com/products/9117)
 * [LSM9DS1 Accelerometer](https://www.sparkfun.com/products/13944)
 * [Class D Amplifier](https://www.sparkfun.com/products/11044)
