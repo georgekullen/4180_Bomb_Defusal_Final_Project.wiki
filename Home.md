@@ -82,7 +82,9 @@ Imported Libraries:
 * [Speaker.h](https://os.mbed.com/users/4180_1/code/speaker_demo_PWM//file/68eee0fb2026/Speaker.h/)
 
 Main.cpp is where all of our code resides:
-`#include "mbed.h"
+
+```
+#include "mbed.h"
 #include "LSM9DS1.h"
 #include "uLCD_4DGL.h"
 #include "Speaker.h"
@@ -1008,6 +1010,8 @@ int main() {
     myLED6 = 0;
     myLED7 = 0;
     uLCD.cls();
-}`
+}
+```
+
 # Closing and Future Plans
 The main issue with the game is the size of LCD screen which makes it difficult to read the directions and play a couple of the games.  We would like to use a Raspberry Pi in lieu of the MBed so that directions can be displayed on an attached monitor.  Another option that would solve this would be to use the usb serial to print directions to the PC monitor.  We would also like to add more minigames and increase the complexity of the current minigames to give the game more replay value.
