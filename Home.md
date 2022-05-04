@@ -24,6 +24,7 @@ Games:
 
 ![Picture1](https://user-images.githubusercontent.com/77942719/166619207-7ed4eb11-5691-43fc-9269-d01d5cdcd724.jpg)
 # Parts and Pinouts
+![unknown](https://user-images.githubusercontent.com/77942719/166692472-a24595cb-aad5-47b6-9e26-2cc5031c81fb.png)
 * [MBED LPC 1768](https://www.sparkfun.com/products/9564) 
 * [LCD Display: uLCD-144G2](https://www.sparkfun.com/products/11377)
 * [3 Pushbuttons](https://www.sparkfun.com/products/97)
