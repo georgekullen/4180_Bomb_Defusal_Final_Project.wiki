@@ -13,6 +13,14 @@
 * Closing
 
 # Project Concept
+Our 4180 final project (Spring 2022) was a Bomb Defusal simulation game.  The game featured 5 different minigames that utilized pushbuttons, an RPG, an accelerometer, LED array, LCD screen, and jumper wires.  Each mini-game is detailed below.  The game is won by completing 6 different games and lost by failing 2 games.  The game resets on a loss.  Each time the game is loaded the order of the minigames is randomized.  The game selection is pseudorandom and will not allow the player to play any of the two previous minigames as their next game.  This means that the player will play 3 of the 5 different games at worst in a flawless (no failures) and on average will experience 4 of the 5 different games in an average successful run.  Another unique feature of the game is an increasing difficulty as the game goes on.  When 2 games are completed the difficulty increases, and when 4 games are completed the difficulty increases again.  Each game changes with different levels of difficulty, except for trivia.
+
+Games:
+* LED timing game: Press the pushbutton when the center LED is glowing (the LEDs cycle left to right)  Difficulty Increase: Faster movement of LEDs.
+* Trivia: Use true/false pushbuttons to answer a series of questions related to embedded in a given time limit.  
+* Ball game: Using the accelerometer, tilt the board to move the displayed ball into the center of the target circle in a given time limit.  Difficulty Increase: Less time to complete.
+* Wire Game: Connect the required colored wires in a given time limit.  Difficulty Increase: Less time to complete.
+* Circle Game: Use the RPG to change the size of the red circle until it matches the target circle in a given time limit.  Difficulty Increase: Less time to complete.
 
 ![Picture1](https://user-images.githubusercontent.com/77942719/166619207-7ed4eb11-5691-43fc-9269-d01d5cdcd724.jpg)
 # Parts and Pinouts
