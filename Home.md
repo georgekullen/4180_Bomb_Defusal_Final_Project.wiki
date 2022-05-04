@@ -18,17 +18,21 @@ uLCD-144G2
 * p28 - TX
 * p27 - RX
 * p29 - reset
-\nSpeaker/Class-D Amp
+
+Speaker/Class-D Amp
 * p21 (PWM)
+
 Pushbuttons
 * p16 (Digital In) _LED Game/Menu_
 * p17 (Digital In) _Trivia True_
 * p18 (Digital In) _Trivia False_
+
 Wire Game
 * p14 (Digital Out) _Red Wire_
 * p15 (Digital Out) _Green Wire_
 * p12 (Digital In) _Orange Wire_
 * p13 (Digital In) _Yellow Wire_
+
 LEDs display
 * p6 (Digital Out) _LED1_
 * p7 (Digital Out) _LED2_
@@ -37,10 +41,12 @@ LEDs display
 * p25 (Digital Out) _LED5_
 * p26 (Digital Out) _LED6_
 * p30 (Digital Out) _LED7_
+
 RGB RPG
 * p24 - Encoder Bit A
 * p23 - Encoder Bit B
 * p22 - Pushbutton SW
+
 LSM9DS1 IMU (accelerometer)
 * p9 SDA
 * p10 SCL
