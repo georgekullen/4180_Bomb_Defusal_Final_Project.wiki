@@ -8,9 +8,9 @@
 
 # Table of Contents
 * [Project Concept](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/wiki#Project-Concept)
-* Parts and Pinouts
-* Code and Imported Mbed Libraries
-* Closing and Future Plans
+* [Parts and Pinouts](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/wiki#Parts-and-Pinouts)
+* [Code and Imported Mbed Libraries](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/wiki#Code-and-Imported-Mbed-Libraries)
+* [Closing and Future Plans](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/wiki#Closing-and-Future-Plans)
 
 # Project Concept
 Our 4180 final project (Spring 2022) was a Bomb Defusal simulation game.  The game featured 5 different minigames that utilized pushbuttons, an RPG, an accelerometer, LED array, LCD screen, and jumper wires.  Each mini-game is detailed below.  The game is won by completing 6 different games and lost by failing 2 games.  The game resets on a loss.  Each time the game is loaded the order of the minigames is randomized.  The game selection is pseudorandom and will not allow the player to play any of the two previous minigames as their next game.  This means that the player will play 3 of the 5 different games at worst in a flawless (no failures) and on average will experience 4 of the 5 different games in an average successful run.  Another unique feature of the game is an increasing difficulty as the game goes on.  When 2 games are completed the difficulty increases, and when 4 games are completed the difficulty increases again.  Each game changes with different levels of difficulty, except for trivia.  The game also features audio feedback when minigames begin, are won or lost, and when the game begins and ends.
