@@ -18,7 +18,7 @@ uLCD-144G2
 * p28 - TX
 * p27 - RX
 * p29 - reset
-Speaker/Class-D Amp
+\nSpeaker/Class-D Amp
 * p21 (PWM)
 Pushbuttons
 * p16 (Digital In) _LED Game/Menu_
