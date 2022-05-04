@@ -74,6 +74,13 @@ LSM9DS1 IMU (accelerometer)
 * p9 SDA
 * p10 SCL
 
+5v External Power is required!
+
+5v Power:
+* uLCD, class D amp
+3.3v Mbed:
+* All others.
+
 # Code and Imported Mbed Libraries
 Imported Libraries:
 * [4DGL-uLCD-SE.lib](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/)
