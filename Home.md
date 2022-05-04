@@ -77,3 +77,4 @@ LSM9DS1 IMU (accelerometer)
 # Code and Imported Mbed Libraries
 
 # Closing
+The main issue with the game is the size of LCD screen which makes it difficult to read the directions and play a couple of the games.  We would like to use a Raspberry Pi in lieu of the MBed so that directions can be displayed on an attached monitor.  Another option that would solve this would be to use the usb serial to print directions to the PC monitor.  We would also like to add more minigames and increase the complexity of the current minigames to give the game more replay value.
