@@ -12,6 +12,7 @@
 * Closing
 
 # Project Concept
+![IMG_5132](https://user-images.githubusercontent.com/77942719/166619218-7dc06cde-fcdd-46d8-a2d3-80c09f8ab2e8.jpg)
 
 # Parts and Pinouts
 uLCD-144G2
@@ -50,6 +51,8 @@ RGB RPG
 LSM9DS1 IMU (accelerometer)
 * p9 SDA
 * p10 SCL
+
+![Picture1](https://user-images.githubusercontent.com/77942719/166619207-7ed4eb11-5691-43fc-9269-d01d5cdcd724.jpg)
 
 # Code and Imported Mbed Libraries
 
