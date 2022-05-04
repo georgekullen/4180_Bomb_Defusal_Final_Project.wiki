@@ -7,7 +7,7 @@
 **Demo Video:** [here](https://www.youtube.com/watch?v=Ndo4XNIw9FM)
 
 # Table of Contents
-* Project Concept
+* [Project Concept](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/wiki#Project-Concept)
 * Parts and Pinouts
 * Code and Imported Mbed Libraries
 * Closing and Future Plans
