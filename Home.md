@@ -16,6 +16,19 @@
 
 ![Picture1](https://user-images.githubusercontent.com/77942719/166619207-7ed4eb11-5691-43fc-9269-d01d5cdcd724.jpg)
 # Parts and Pinouts
+* [MBED LPC 1768](https://www.sparkfun.com/products/9564) 
+* [LCD Display: uLCD-144G2](https://www.sparkfun.com/products/11377)
+* [3 Pushbuttons](https://www.sparkfun.com/products/97)
+* [Speaker](https://www.sparkfun.com/products/11089)
+* [Resistors: 330ohm](https://www.sparkfun.com/products/14490)
+* [Jumper Wires(M/M and M/F)](https://www.sparkfun.com/products/124, https://www.sparkfun.com/products/12794)
+* [Rotary Pulse Generator](https://www.sparkfun.com/products/9117)
+* [LSM9DS1 Accelerometer](https://www.sparkfun.com/products/13944)
+* [Class D Amplifier](https://www.sparkfun.com/products/11044)
+
+Here is an image of the fully wired device:
+![IMG_5132](https://user-images.githubusercontent.com/77942719/166619218-7dc06cde-fcdd-46d8-a2d3-80c09f8ab2e8.jpg)
+
 uLCD-144G2
 * p28 - TX
 * p27 - RX
@@ -52,8 +65,6 @@ RGB RPG
 LSM9DS1 IMU (accelerometer)
 * p9 SDA
 * p10 SCL
-
-![IMG_5132](https://user-images.githubusercontent.com/77942719/166619218-7dc06cde-fcdd-46d8-a2d3-80c09f8ab2e8.jpg)
 
 # Code and Imported Mbed Libraries
 
