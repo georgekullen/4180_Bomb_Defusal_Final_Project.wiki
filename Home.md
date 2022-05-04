@@ -75,6 +75,27 @@ LSM9DS1 IMU (accelerometer)
 * p10 SCL
 
 # Code and Imported Mbed Libraries
+Imported Libraries:
+# [4DGL-uLCD-SE.lib](https://os.mbed.com/users/4180_1/code/4DGL-uLCD-SE/)
+# [LSM9DS1_Library.lib](https://os.mbed.com/users/4180_1/code/LSM9DS1_Library/)
+# [RPG.lib](https://os.mbed.com/users/canderson199/code/RPG/)
+# [Speaker.h](https://os.mbed.com/users/4180_1/code/speaker_demo_PWM//file/68eee0fb2026/Speaker.h/)
+
+Main.cpp is too large to leave here.  Here are some valuable snippets:
+
+Imports and Initalizations:
+
+Pushbutton Interrupts:
+
+Game Selection Randomization:
+
+LED Game:
+
+Ball Game:
+
+RPG Circle Game:
+
+Win and Loss:
 
 # Closing and Future Plans
 The main issue with the game is the size of LCD screen which makes it difficult to read the directions and play a couple of the games.  We would like to use a Raspberry Pi in lieu of the MBed so that directions can be displayed on an attached monitor.  Another option that would solve this would be to use the usb serial to print directions to the PC monitor.  We would also like to add more minigames and increase the complexity of the current minigames to give the game more replay value.
