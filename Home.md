@@ -147,6 +147,7 @@ int targetCircleY = 64;
 int playerCircleX = rand()%(100) + 10;
 int playerCircleY = rand()%(100) + 10;
 int timeToMove = 0;`
+
 Pushbutton Interrupts:
 `void pb3_hit_interrupt (void) {
     if(LED_run) {
@@ -324,8 +325,8 @@ void pb_false_hit_interrupt (void) {
     }
     T.stop();
     T.reset();
-}
-`
+}`
+
 Game Selection Randomization:
 `//Core GameLoop
     while(!gameOver) { //Verify Game is run (game over does not imply W or L)
@@ -347,6 +348,7 @@ Game Selection Randomization:
             uLCD.text_width(2);
             uLCD.text_height(2);
             uLCD.printf("Trivia!\n");`
+
 LED Game:
 `int currentStrikes = strikes;
             int currentDubs = dubs;
@@ -413,6 +415,7 @@ LED Game:
             }
             
             break;`
+
 Ball Game:
 `playerCircleX = rand()%(100) + 10;
             playerCircleY = rand()%(100) + 10;
@@ -468,6 +471,7 @@ Ball Game:
                 uLCD.circle(playerCircleX, playerCircleY, CIRCLERADIUS - 2, WHITE);
                 wait(0.05);
             }`
+
 RPG Circle Game:
 `playerCircleRadius = rand()%(50) + 30;
                 targetCircleRadius = rand()%(15) + 5;
@@ -513,6 +517,7 @@ RPG Circle Game:
                     wait(.02);
                 }
                 wait(3);`
+
 Win and Loss:
 ` if(dubs >= 6) {
             gameOver = true;
@@ -615,5 +620,6 @@ Win and Loss:
     myLED7 = 0;
     uLCD.cls();
 }`
+
 # Closing and Future Plans
 The main issue with the game is the size of LCD screen which makes it difficult to read the directions and play a couple of the games.  We would like to use a Raspberry Pi in lieu of the MBed so that directions can be displayed on an attached monitor.  Another option that would solve this would be to use the usb serial to print directions to the PC monitor.  We would also like to add more minigames and increase the complexity of the current minigames to give the game more replay value.
