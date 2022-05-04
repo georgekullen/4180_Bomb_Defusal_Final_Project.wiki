@@ -1,7 +1,7 @@
 # Bomb Defusal Game
 **Team Members:** George Kullen and Raymond Murphy
 
-**Presentation Slides:** [Bomb_defusal_Game.pptx](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/files/8617710/Bomb_defusal_Game.pptx)
+**Presentation Slides:** [here](https://github.com/georgekullen/4180_Bomb_Defusal_Final_Project/files/8617710/Bomb_defusal_Game.pptx)
 
 
 **Demo Video:** [here](https://www.youtube.com/watch?v=Ndo4XNIw9FM)
